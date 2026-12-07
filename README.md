@@ -1,4 +1,4 @@
-# Lake DeFi & Pool Intelligence
+# Lake IPool - DeFi & Pool Intelligence
 
 **Seu saldo não conta a história toda.**
 Descubra, em segundos, se suas pools de liquidez estão realmente dando lucro.
